@@ -1,0 +1,20 @@
+{
+  "totalProducts": 385,
+  "actualImageFiles": 1167,
+  "distinctMappedImagePaths": 1155,
+  "productsWithValidImages": 385,
+  "productsMissingImages": [],
+  "original3DConceptProducts": 373,
+  "existingStudioImageProducts": 12,
+  "productsWithMultipleViews": 373,
+  "brokenImagePaths": [],
+  "browserDecodeFailures": [],
+  "categoryMappingMismatches": [],
+  "duplicateFileContents": [],
+  "notes": [
+    "Image files include source and responsive derivatives. Mapped paths count unique URLs used by product galleries.",
+    "3D renders are original concept imagery, not photographs of physical stock.",
+    "Category folder checks verify mapping structure. Named motifs and existing studio images still require human visual review.",
+    "Rights to pre-existing studio images were not independently verified."
+  ]
+}
